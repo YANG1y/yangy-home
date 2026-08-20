@@ -12,6 +12,7 @@
     "@fontsource/manrope": "^5.3.0",
     "@fontsource/noto-sans-sc": "^5.3.0",
     "@lucide/vue": "latest",
+    "@vercel/analytics": "^2.0.1",
     "@vitejs/plugin-vue": "latest",
     "vite": "latest",
     "vue": "latest"
