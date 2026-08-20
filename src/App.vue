@@ -1,5 +1,6 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
+import { inject } from '@vercel/analytics'
 import siteConfig from './config/site.json'
 import CommunityIcon from './components/icons/CommunityIcon.vue'
 import QqIcon from './components/icons/QqIcon.vue'
@@ -134,6 +135,7 @@ const typeNext = () => {
 }
 
 onMounted(() => {
+  inject()
   document.title = siteConfig.pageTitle || document.title
   const favicon = document.querySelector('link[rel="icon"]')
   if (favicon && siteConfig.favicon) favicon.href = siteConfig.favicon
