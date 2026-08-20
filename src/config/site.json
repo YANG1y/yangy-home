@@ -1,0 +1,47 @@
+{
+  "pageTitle": "洋洋 Home",
+  "favicon": "/favicon.svg",
+  "profile": {
+    "name": "洋洋",
+    "alias": "Home",
+    "intro": "",
+    "avatar": "http://q.qlogo.cn/headimg_dl?dst_uin=3531772402&spec=640"
+  },
+  "typewriterTexts": [
+    "把复杂的事情做得简单一点。",
+    "设计、代码，还有一点好奇心。",
+    "保持热爱，保持清醒。"
+  ],
+  "socialLinks": [
+    {
+      "label": "邮箱",
+      "icon": "Mail",
+      "href": "mailto:mate@ccnv.top",
+      "external": false
+    },
+    {
+      "label": "代码",
+      "icon": "Braces",
+      "href": "https://github.com/YANG1y",
+      "external": true
+    },
+
+    {
+      "label": "联系我",
+      "icon": "QQ",
+      "href": "https://qm.qq.com/q/ip6ihkZah4",
+      "external": true
+    }
+  ],
+  "destinations": [
+    { "label": "NexoraX", "icon": "Community", "href": "https://nexo.jiuykj.com/" },
+    { "label": "CloudHub", "icon": "Image", "href": "https://api.ccoz.top/" },
+    { "label": "NexaShop", "icon": "Shop", "href": "https://shop.ccnv.top/" },
+    { "label": "服务监测", "icon": "BarChart3", "href": "https://ss.ccoz.top/" },
+    { "label": "OpenList", "icon": "HardDrive", "href": "https://list.ccoz.top/" },
+    { "label": "NexoClient", "icon": "Code2", "href": "#code" }
+  ],
+  "footerText": "© 2026 洋洋 Home · Made with Vue 3",
+  "filingText": "蒙ICP备2025024964号-6",
+  "filingHref": "https://beian.miit.gov.cn/"
+}

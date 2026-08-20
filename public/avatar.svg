@@ -1,0 +1,15 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="avatarGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#dddddd" />
+    </linearGradient>
+  </defs>
+  <circle cx="90" cy="90" r="90" fill="url(#avatarGradient)" />
+  <circle cx="90" cy="72" r="36" fill="#ffd9c2" />
+  <path d="M38 175c5-48 24-72 52-72s47 24 52 72" fill="#2b2b2b" />
+  <path d="M50 71c3-40 23-56 43-56 29 0 44 20 42 51-18-4-34-15-45-29-6 16-19 29-40 34Z" fill="#181818" />
+  <circle cx="77" cy="74" r="3.5" fill="#222222" />
+  <circle cx="104" cy="74" r="3.5" fill="#222222" />
+  <path d="M78 91c8 6 17 6 25 0" stroke="#c47762" stroke-width="3.5" stroke-linecap="round" fill="none" />
+</svg>
